@@ -194,6 +194,7 @@ A curated list of open-source alternatives to popular software and services. Eac
 ### Monitoring
 
 *   [Gatus](https://gatus.io/): An advanced automated status page that monitors applications and sends alerts when issues arise, providing real-time visibility into system health.
+*   [SiteWatcher](https://github.com/NikKurkov/sitewatcher): Self-hosted website uptime, TLS certificate and domain expiry monitoring, with public status pages.
 *   [VictoriaMetrics](https://victoriametrics.com/): A cost-efficient, open-source time series database and monitoring solution designed for scalability and reliability.
 *   [Cachet](https://cachethq.io/): An open-source status page system that enhances transparency in downtime communication for startups to Fortune 500 companies.
 
